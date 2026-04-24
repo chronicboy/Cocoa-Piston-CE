@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "cocoapiston-ce",
+  "version": "${version}",
+  "name": "Cocoa Piston CE",
+  "description": "Allows cocoa beans to be pushed and pulled by pistons when attached to jungle logs.",
+  "authors": [
+    "chronicboy31"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "btw:addon": [
+      "btw.community.cocoapiston.CocoaPistonAddon"
+    ]
+  },
+  "custom": {
+    "btw:addon_prefix": "CP"
+  },
+  "mixins": [
+    "cocoapiston.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.14.6",
+    "minecraft": "1.6.4"
+  }
+}

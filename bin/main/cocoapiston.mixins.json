@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "btw.community.cocoapiston.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "BlockCocoaMixin",
+    "BlockPistonBaseMixin"
+  ],
+  "client": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
